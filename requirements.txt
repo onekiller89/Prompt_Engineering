@@ -49,7 +49,7 @@ nest-asyncio==1.6.0
 networkx==3.3
 numpy==1.26.4
 openai==1.51.1
-orjson==3.10.7
+orjson==3.13.0
 packaging==24.1
 parso==0.8.4
 pillow==10.4.0
